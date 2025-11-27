@@ -1,0 +1,59 @@
+<!-- Began working 11/13/25 -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- <link rel="stylesheet" href="/stylesheets/style.css" > -->
+    <script src="/javascripts/main.js" defer></script>
+    <title>
+        All Entries
+    </title>
+</head>
+<body>
+    <header>
+        <h1>
+            Submission Page
+        </h1>
+    </header>
+    <section>
+        <div>
+            <p>
+                Have favorite piece of media not yet added to the archive?
+            </p>
+            <p>
+                Submit them on this page!
+            </p>
+        </div>
+        <div>
+            <h2>
+                Type of Media:
+            </h2>
+            <label for="Type">What are you submitting?:</label>
+            <select id="Type" name="media_type">
+                <option value="game">game</option>
+                <option value="image">image</option>
+                <option value="text">text</option>
+                <option value="video/movie">video/movie</option>
+                <option value="other">other</option>
+
+            </select>
+        </div>
+        <div>
+            <h2>
+                Description:
+            </h2>
+                <textarea name="message" rows="5" cols="40" placeholder="Describe your submission..."></textarea>
+        </div>
+        <div>
+            <h2>
+                Submit File:
+            </h2>
+            <p>
+                Only image and text submissions accepted at the moment.
+            </p>
+            <button type="submit" id="submit">Submit!</button>
+        </div>
+    </section>
+</body>
+</html>
